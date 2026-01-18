@@ -1,17 +1,19 @@
-const { default: Typed } = require("typed.js");
-
-s(window).on("scroll", function () {
+$(window).on("scroll", function () {
   var scrollTop = $(window).scrollTop();
   if (scrollTop >= 100) {
-    $("body").addClass("fixed-header");
+    $(".main-header").addClass("fixed-header");
   } else {
-    $("body").removeClass("fixed-header");
+    $(".main-header").removeClass("fixed-header");
   }
 });
 
 $(document).ready(function () {
   new Typed("#type-it", {
-    strings: ["Web Developer", "Backend Developer"],
+    strings: [
+      "Aspiring Backend Developer",
+      "Aspiring Embedded Systems Developer",
+      "Network Enthusiast",
+    ],
     typeSpeed: 100,
     loop: true,
   });
