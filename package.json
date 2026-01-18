@@ -1,0 +1,20 @@
+{
+  "name": "myporfolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "boxicons": "^2.1.4",
+    "jquery": "^4.0.0-rc.1",
+    "owl.carousel": "^2.3.4",
+    "typed.js": "^2.1.0"
+  }
+}
