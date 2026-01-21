@@ -8,13 +8,19 @@ $(window).on("scroll", function () {
 });
 
 $(document).ready(function () {
-  new Typed("#type-it", {
-    strings: [
-      "Aspiring Backend Developer",
-      "Aspiring Embedded Systems Developer",
-      "Network Enthusiast",
-    ],
-    typeSpeed: 100,
-    loop: true,
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
+  if (!prefersReducedMotion) {
+    new Typed("#type-it", {
+      strings: ["Backend Developer"],
+      typeSpeed: 100,
+      loop: true,
+    });
+  }
+
+  $.scrollIt({
+    easing: "linear",
+    topOffset: -70,
   });
 });
