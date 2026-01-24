@@ -403,8 +403,16 @@ main {
   }
 }
 
+.education-section {
+  background-image: url("../img/Education-background.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
 .about-text p {
   font-size: 18px;
+  text-align: justify;
 }
 
 .feature-box {
@@ -487,6 +495,15 @@ main {
   padding-left: 15px;
 }
 
+#skills .row {
+  display: flex;
+  align-items: stretch;
+}
+#skills .col-lg-6 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .project-box .project-img {
   position: relative;
   border: 2px solid var(--dark-color);
@@ -503,14 +520,15 @@ main {
   padding: 8px 20px;
   background: rgba(255, 101, 28, 0.2);
   color: var(--primary-color);
-  letter-spacing: uppercase;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   font-weight: 500;
   font-size: 12px;
   border-radius: 30px;
   margin-bottom: 18px;
 }
 
-.project-box .project-text h4 {
+.project-box .project-text h3 {
   font-size: 32px;
   color: var(--dark-color);
   font-weight: 600;
@@ -518,7 +536,7 @@ main {
 }
 
 @media (max-width: 767px) {
-  .project-box .project-text h4 {
+  .project-box .project-text h3 {
     font-size: 26px;
     margin-bottom: 10px;
   }

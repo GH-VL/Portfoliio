@@ -14,8 +14,12 @@ $(document).ready(function () {
   ).matches;
   if (!prefersReducedMotion) {
     new Typed("#type-it", {
-      strings: ["Backend Developer"],
-      typeSpeed: 150,
+      strings: [
+        "Backend Developer",
+        "Computer Science Student",
+        "Software Engineer",
+      ],
+      typeSpeed: 100,
       loop: true,
     });
   }
@@ -29,5 +33,33 @@ $(document).ready(function () {
     onPageChange: null,
     topOffset: 0,
     margin: 1,
+  });
+  $("#contactForm").on("submit", function (event) {
+    event.preventDefault();
+    const form = this;
+    const formMessage = $("#formMessage");
+
+    fetch(form.action, {
+      method: form.method,
+      body: new FormData(form),
+      headers: { Accept: "application/json" },
+    })
+      .then((response) => {
+        if (response.ok) {
+          formMessage.html(
+            '<span class="text-success">Message sent successfully!</span>',
+          );
+          form.reset();
+        } else {
+          formMessage.html(
+            '<span class="text-danger">Oops! Something went wrong.</span>',
+          );
+        }
+      })
+      .catch(() => {
+        formMessage.html(
+          '<span class="text-danger">Oops! Something went wrong.</span>',
+        );
+      });
   });
 });
