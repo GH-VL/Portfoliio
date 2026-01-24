@@ -1,9 +1,10 @@
+const header = $(".main-header");
+
 $(window).on("scroll", function () {
-  var scrollTop = $(window).scrollTop();
-  if (scrollTop >= 100) {
-    $(".main-header").addClass("fixed-header");
+  if ($(this).scrollTop() >= 100) {
+    header.addClass("fixed-header");
   } else {
-    $(".main-header").removeClass("fixed-header");
+    header.removeClass("fixed-header");
   }
 });
 
@@ -14,13 +15,19 @@ $(document).ready(function () {
   if (!prefersReducedMotion) {
     new Typed("#type-it", {
       strings: ["Backend Developer"],
-      typeSpeed: 100,
+      typeSpeed: 150,
       loop: true,
     });
   }
 
   $.scrollIt({
+    upKey: 38,
+    downKey: 40,
     easing: "linear",
-    topOffset: -70,
+    scrollTime: 600,
+    activeClass: "active",
+    onPageChange: null,
+    topOffset: 0,
+    margin: 1,
   });
 });

@@ -98,6 +98,10 @@ a:hover {
     outline: none;
     box-shadow: none;
   }
+  .main-header .navbar-toggler:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+  }
   .main-header .navbar-toggler span {
     height: 2px;
     width: 25px;
@@ -211,7 +215,7 @@ main {
   font-weight: 600;
   color: var(--dark-color);
   margin: 0 0 35px;
-  list-style: 1;
+  line-height: 1;
 }
 @media (max-width: 1200px) {
   .home-section .home-intro h1 {
@@ -326,7 +330,7 @@ main {
     transform: translate(-300px, 151px) rotate(0);
   }
   100% {
-    transform: translate(251, -200px) rotate(180deg);
+    transform: translate(251px, -200px) rotate(180deg);
   }
 }
 @keyframes aniFour {
@@ -340,7 +344,7 @@ main {
     transform: translate(-263px, 100px) rotate(108deg);
   }
   100% {
-    transform: translate(-px, 0) rotate(180deg);
+    transform: translate(-1px, 0) rotate(180deg);
   }
 }
 
